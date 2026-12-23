@@ -43,8 +43,8 @@ See `../ASSUMPTIONS.md` for newly adopted assumptions.
 <img width="411" height="211" alt="image" src="https://github.com/user-attachments/assets/58ab5051-b008-442a-8176-787cafc2a98f" />
 
 ---
-### Client Architecture
-<img width="334" height="209" alt="image" src="https://github.com/user-attachments/assets/d77ec642-3845-4284-86e4-750fb37a2ec8" />
+<!-- ### Client Architecture
+<img width="334" height="209" alt="image" src="https://github.com/user-attachments/assets/d77ec642-3845-4284-86e4-750fb37a2ec8" /> -->
 
 ---
 ### Connection Manager and Receiver
