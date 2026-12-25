@@ -1,7 +1,7 @@
 ### Chat Server
 #### Requirements
-1. Up to 10 clients can connect to server concurrently.
-2. Up to 10 clients can send up to 100 text messages of maximum size 100 to the server concurrently.
+1. Up to 10 clients can connect to server.
+2. Up to 10 clients can send up to 100 text messages of maximum size 100 to the server.
 3. Server should write the text messages in a file named message.txt.
 4. Client can close the connection.
 
